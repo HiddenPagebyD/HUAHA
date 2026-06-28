@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday ❤️</title>
+
+    <!-- Pixel Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="friendship">
+
+<p>Friendship</p>
+
+<div id="bar">
+
+<div id="fill"></div>
+
+</div>
+
+</div>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Pixel Stars -->
+    <div id="stars"></div>
+
+    <!-- ========================= -->
+    <!-- TITLE SCREEN -->
+    <!-- ========================= -->
+
+    <section id="titleScreen" class="screen active">
+
+        <h1 class="gameTitle">
+            HAPPY<br>
+            BIRTHDAY
+        </h1>
+
+        <p class="pressStart">
+            ► PRESS ENTER ◄
+        </p>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- MAIN MENU -->
+    <!-- ========================= -->
+
+    <section id="menuScreen" class="screen">
+
+        <h2 class="menuTitle">
+            MAIN MENU
+        </h2>
+
+        <div class="menu">
+
+            <button class="menuBtn" id="giftBtn">
+                🎁 Gift
+            </button>
+
+            <button class="menuBtn" id="cakeBtn">
+                🎂 Cake
+            </button>
+
+            <button class="menuBtn" id="letterBtn">
+                💌 Letter
+            </button>
+
+            <button class="menuBtn" id="musicBtn">
+                🎵 Music
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- GIFT -->
+    <!-- ========================= -->
+
+  <section id="giftScreen" class="screen">
+
+    <div class="pixelWindow">
+
+        <h2>🎁 SECRET GIFT</h2>
+
+        <div id="giftBox">
+            🎁
+        </div>
+
+        <p id="giftStatus"></p>
+
+        <button id="openGift">
+            OPEN
+        </button>
+
+        <button id="giftBack">
+            ⬅ BACK
+        </button>
+
+    </div>
+
+</section>
+
+    <!-- ========================= -->
+    <!-- CAKE -->
+    <!-- ========================= -->
+
+    <section id="cakeScreen" class="screen">
+
+        <div class="pixelWindow">
+
+            <h2>🎂 Birthday Cake</h2>
+
+            <div id="cake">
+                🎂
+            </div>
+
+            <button id="lightCandles">
+    LIGHT CANDLES
+</button>
+
+<p id="cakeHint"></p>
+
+            <button id="cakeBack">
+⬅ BACK
+</button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- LETTER -->
+    <!-- ========================= -->
+
+    <section id="letterScreen" class="screen">
+
+    <div class="pixelWindow">
+
+        <h2>💌 A Letter For You</h2>
+
+        <div id="envelope">
+    💌
+
+    <div id="stamp">
+        FROM<br>
+        Dianne ❤️
+    </div>
+
+</div>
+
+        <button id="openLetter">
+            OPEN LETTER
+        </button>
+
+        <div id="letterText"></div>
+
+        <button id="letterBack">
+            ⬅ BACK
+        </button>
+
+    </div>
+
+</section>
+
+    <!-- ========================= -->
+    <!-- DIALOGUE BOX -->
+    <!-- ========================= -->
+
+    <div id="dialogueBox">
+
+        <div id="dialogueName">
+            SYSTEM
+        </div>
+
+        <div id="dialogueText">
+
+        </div>
+
+        <div id="continueHint">
+            ▼ Press Z
+        </div>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- FADE -->
+    <!-- ========================= -->
+
+    <div id="secretHeart">
+❤️
+</div>
+
+<div id="achievement">
+</div>
+
+<div id="balloonContainer"></div>
+
+<div id="npc">
+    🌼
+</div>
+
+<div id="npcBubble"></div>
+
+    <div id="fade"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
